@@ -1,0 +1,149 @@
+
+.skills-section {
+  padding: 110px 8%;
+  background: #ffffff;
+}
+
+.skills-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.skill-card {
+  min-width: 0;
+  padding: 30px;
+  background: #fafaff;
+  border: 1px solid #eeeef5;
+  border-radius: 16px;
+  transition: 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  border-color: #635bff;
+  box-shadow: 0 15px 35px #635bff12;
+}
+
+.skill-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.skill-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #eeedff;
+  color: #635bff;
+  border-radius: 12px;
+}
+
+.skill-card-heading h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-tag {
+  padding: 10px 16px;
+  background: white;
+  border: 1px solid #e8e8ef;
+  border-radius: 8px;
+  color: #555;
+  font-size: 13px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.skill-tag:hover {
+  background: #635bff;
+  color: white;
+  border-color: #635bff;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .skills-section {
+    padding: 90px 6%;
+  }
+
+  .skills-grid {
+    gap: 20px;
+  }
+
+  .skill-card {
+    padding: 25px;
+  }
+
+  .skill-tags {
+    gap: 10px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .skills-section {
+    padding: 75px 6%;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .skill-card {
+    padding: 24px;
+  }
+
+  .skill-card-heading {
+    margin-bottom: 20px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .skills-section {
+    padding: 65px 5%;
+  }
+
+  .skill-card {
+    padding: 20px;
+  }
+
+  .skill-card-heading {
+    gap: 12px;
+  }
+
+  .skill-card-heading h3 {
+    font-size: 16px;
+  }
+
+  .skill-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+  .skill-tags {
+    gap: 9px;
+  }
+
+  .skill-tag {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+}
