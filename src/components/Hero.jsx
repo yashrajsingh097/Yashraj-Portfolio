@@ -7,7 +7,7 @@ import {
   BriefcaseBusiness
 } from "lucide-react";  
 import { motion } from "framer-motion";
-import { fadeUp, fadeIn } from "../utils/Animation";
+import { fadeUp, fadeIn } from "../Utils/Animation";
 
 export default function Hero() {
   return (
